@@ -13,7 +13,8 @@ Audience: startup and tech founders, foreign entrepreneurs setting up in Malta, 
 
 ## Hard rules
 - Maltese and EU law and terminology only. No US concepts or wording.
-- Never mention 2015, ADD's founding year, how long ADD has operated, or ADD's licence/authorisation.
+- ADD is MFSA-authorised: state this whenever ADD itself is described (ADD-focused posts, closing/CTA lines, any "about us" text), e.g. "ADD Corporate, an MFSA-authorised corporate service provider". Wording: "MFSA-authorised" or "authorised by the MFSA".
+- Never mention 2015, ADD's founding year, how long ADD has operated, or when the authorisation was obtained.
 - No tax rates, tax refunds, "tax efficiency", "low tax" or tax-planning angles. Ever.
 - Never say every Maltese company needs an audit.
 - No pricing. Document/KYC lists are non-exhaustive.
