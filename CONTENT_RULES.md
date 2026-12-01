@@ -1,6 +1,6 @@
 # ADD social content rules
 
-Brand: ADD Professional Services Ltd, a corporate service provider in Naxxar, Malta. Website https://addcorporate.com/.
+Brand: ADD Corporate (trading name of ADD Professional Services Ltd), a corporate service provider in Naxxar, Malta. Refer to the firm as "ADD Corporate" or "ADD" in posts. Social handles: Instagram @add_corporate, LinkedIn page ADD Corporate. Website https://addcorporate.com/.
 Services: company formation, company secretary, director services, registered office, payroll, accounting and bookkeeping (Xero Gold Partner), AML support (BRA/REQ reviews, AML health checks, AML policies).
 ADD does NOT prepare financial statements or tax returns and is NOT an audit firm.
 Audience: startup and tech founders, foreign entrepreneurs setting up in Malta, companies unhappy with their current provider.
