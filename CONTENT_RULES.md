@@ -24,4 +24,4 @@ Audience: startup and tech founders, foreign entrepreneurs setting up in Malta, 
 
 ## Voice
 Natural and human, plain punctuation. No em/en dashes, no emojis, no hashtags, no bold. Avoid AI-sounding words (navigate, landscape, seamless, unlock, delve, elevate, game-changer, in today's fast-paced). Open positively. Not salesy. Close softly: send us a message, or visit addcorporate.com.
-Instagram captions: 80-200 words, end with "(link in bio)". LinkedIn page posts: 100-200 words; put https://addcorporate.com/ as first comment, not in the body.
+Instagram captions: 80-200 words, end with "(link in bio)". LinkedIn page posts: 100-200 words; no links in the body and no first comment (Buffer free plan doesn't support it). The image shows addcorporate.com.
